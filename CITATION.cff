@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: ScholarDiff
+message: "If ScholarDiff helps your research workflow, please cite the software."
+type: software
+authors:
+  - name: YKL17
+version: 0.1.0
+date-released: 2026-08-10
+repository-code: "https://github.com/YKL17/ScholarDiff"
+license: MIT

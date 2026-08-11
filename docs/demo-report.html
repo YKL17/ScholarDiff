@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ScholarDiff report</title>
+<style>
+:root{--bg:#f6f7f9;--ink:#15171a;--muted:#656b73;--card:#fff;--line:#dfe3e8}
+*{box-sizing:border-box} body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:1080px;margin:0 auto;padding:48px 24px 80px} .eyebrow{font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+h1{font-size:44px;line-height:1.05;margin:8px 0 12px} .sub{color:var(--muted);font-size:18px;max-width:800px}
+.summary{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0} .pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-weight:650}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;margin:18px 0;box-shadow:0 8px 25px rgba(0,0,0,.035)}
+.card.high{border-left:6px solid #b3261e} .card.medium{border-left:6px solid #a35d00} .card.low{border-left:6px solid #4169a1}
+.meta{display:flex;gap:10px;align-items:center;color:var(--muted)} .badge{font-size:12px;font-weight:800;letter-spacing:.06em}
+h2{margin:10px 0 8px;font-size:22px} h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px} pre{white-space:pre-wrap;background:#f8f9fb;border:1px solid #eceff2;padding:14px;border-radius:12px;font-family:inherit;line-height:1.5}
+footer{margin-top:36px;color:var(--muted);font-size:13px} @media(max-width:760px){.pair{grid-template-columns:1fr}h1{font-size:36px}}
+</style></head><body><main>
+<div class="eyebrow">ScholarDiff · academic meaning drift report</div>
+<h1>What did the revision change beyond words?</h1>
+<p class="sub"><strong>original.tex</strong> → <strong>revised.tex</strong>. Rule-based checks flag numerical, statistical, causal, citation, hedging, and limitation changes.</p>
+<div class="summary"><div class="pill">8 high</div><div class="pill">3 medium</div><div class="pill">11 total</div></div>
+
+        <article class="card high">
+          <div class="meta"><span class="badge">HIGH</span> <code>SD101</code></div>
+          <h2>Numerical content changed</h2>
+          <p>Matched sentences contain different numbers or units (similarity 0.82).</p>
+          <div class="pair"><div><h3>Original · line 3</h3><pre>EITC exposure is associated with a 8.1 percent increase in college completion, but the estimate is not statistically significant (p = 0.084).</pre></div><div><h3>Revised · line 3</h3><pre>EITC exposure causes a 8.1 percentage point increase in college completion, and the effect is statistically significant (p = 0.041).</pre></div></div>
+        </article>
+        
+        <article class="card high">
+          <div class="meta"><span class="badge">HIGH</span> <code>SD102</code></div>
+          <h2>Percent / percentage-point meaning changed</h2>
+          <p>A percent expression changed to percentage points (or vice versa). These are not interchangeable.</p>
+          <div class="pair"><div><h3>Original · line 3</h3><pre>EITC exposure is associated with a 8.1 percent increase in college completion, but the estimate is not statistically significant (p = 0.084).</pre></div><div><h3>Revised · line 3</h3><pre>EITC exposure causes a 8.1 percentage point increase in college completion, and the effect is statistically significant (p = 0.041).</pre></div></div>
+        </article>
+        
+        <article class="card high">
+          <div class="meta"><span class="badge">HIGH</span> <code>SD201</code></div>
+          <h2>Statistical significance was reversed</h2>
+          <p>The original describes a result as insignificant, while the revision describes it as significant.</p>
+          <div class="pair"><div><h3>Original · line 3</h3><pre>EITC exposure is associated with a 8.1 percent increase in college completion, but the estimate is not statistically significant (p = 0.084).</pre></div><div><h3>Revised · line 3</h3><pre>EITC exposure causes a 8.1 percentage point increase in college completion, and the effect is statistically significant (p = 0.041).</pre></div></div>
+        </article>
+        
+        <article class="card high">
+          <div class="meta"><span class="badge">HIGH</span> <code>SD203</code></div>
+          <h2>p-value expression changed</h2>
+          <p>Original p-value expression(s): [&#x27;p = 0.084&#x27;]; revised: [&#x27;p = 0.041&#x27;].</p>
+          <div class="pair"><div><h3>Original · line 3</h3><pre>EITC exposure is associated with a 8.1 percent increase in college completion, but the estimate is not statistically significant (p = 0.084).</pre></div><div><h3>Revised · line 3</h3><pre>EITC exposure causes a 8.1 percentage point increase in college completion, and the effect is statistically significant (p = 0.041).</pre></div></div>
+        </article>
+        
+        <article class="card high">
+          <div class="meta"><span class="badge">HIGH</span> <code>SD301</code></div>
+          <h2>Causal interpretation strengthened</h2>
+          <p>Associational wording in the original was replaced with language that can imply causality.</p>
+          <div class="pair"><div><h3>Original · line 3</h3><pre>EITC exposure is associated with a 8.1 percent increase in college completion, but the estimate is not statistically significant (p = 0.084).</pre></div><div><h3>Revised · line 3</h3><pre>EITC exposure causes a 8.1 percentage point increase in college completion, and the effect is statistically significant (p = 0.041).</pre></div></div>
+        </article>
+        
+        <article class="card high">
+          <div class="meta"><span class="badge">HIGH</span> <code>SD303</code></div>
+          <h2>Negation may have been removed</h2>
+          <p>A negation appears in the original matched sentence but not in the revision.</p>
+          <div class="pair"><div><h3>Original · line 3</h3><pre>EITC exposure is associated with a 8.1 percent increase in college completion, but the estimate is not statistically significant (p = 0.084).</pre></div><div><h3>Revised · line 3</h3><pre>EITC exposure causes a 8.1 percentage point increase in college completion, and the effect is statistically significant (p = 0.041).</pre></div></div>
+        </article>
+        
+        <article class="card medium">
+          <div class="meta"><span class="badge">MEDIUM</span> <code>SD302</code></div>
+          <h2>Hedging language removed</h2>
+          <p>The revision removes cautionary wording: may.</p>
+          <div class="pair"><div><h3>Original · line 5</h3><pre>The estimate may reflect residual differences across states and does not establish causality.</pre></div><div><h3>Revised · line 5</h3><pre>The estimate reflects differences across states.</pre></div></div>
+        </article>
+        
+        <article class="card high">
+          <div class="meta"><span class="badge">HIGH</span> <code>SD303</code></div>
+          <h2>Negation may have been removed</h2>
+          <p>A negation appears in the original matched sentence but not in the revision.</p>
+          <div class="pair"><div><h3>Original · line 5</h3><pre>The estimate may reflect residual differences across states and does not establish causality.</pre></div><div><h3>Revised · line 5</h3><pre>The estimate reflects differences across states.</pre></div></div>
+        </article>
+        
+        <article class="card high">
+          <div class="meta"><span class="badge">HIGH</span> <code>SD101</code></div>
+          <h2>Numerical content changed</h2>
+          <p>Matched sentences contain different numbers or units (similarity 1.00).</p>
+          <div class="pair"><div><h3>Original · line 7</h3><pre>The analytic sample contains N = 2,252 observations.</pre></div><div><h3>Revised · line 7</h3><pre>The analytic sample contains N = 2,591 observations.</pre></div></div>
+        </article>
+        
+        <article class="card medium">
+          <div class="meta"><span class="badge">MEDIUM</span> <code>SD501</code></div>
+          <h2>Limitation language disappeared</h2>
+          <p>The revision no longer contains one or more caution/limitation markers: does not establish causality.</p>
+          
+        </article>
+        
+        <article class="card medium">
+          <div class="meta"><span class="badge">MEDIUM</span> <code>SD401</code></div>
+          <h2>Citation count decreased</h2>
+          <p>The revision contains fewer recognizable citations overall (1 → 0).</p>
+          
+        </article>
+        
+<footer>ScholarDiff v0.1.0 · Local-first · No document upload required.</footer>
+</main></body></html>

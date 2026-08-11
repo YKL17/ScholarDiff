@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scholardiff"
+version = "0.1.0"
+description = "Detect academic meaning drift between an original draft and an AI-assisted revision."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "YKL17"}]
+keywords = ["academic-writing", "research", "latex", "ai", "diff", "lint", "reproducibility"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Text Processing",
+]
+
+[project.scripts]
+scholardiff = "scholardiff.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/YKL17/ScholarDiff"
+Issues = "https://github.com/YKL17/ScholarDiff/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

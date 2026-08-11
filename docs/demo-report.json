@@ -1,0 +1,119 @@
+{
+  "summary": {
+    "high": 8,
+    "medium": 3,
+    "low": 0
+  },
+  "findings": [
+    {
+      "code": "SD101",
+      "severity": "high",
+      "title": "Numerical content changed",
+      "message": "Matched sentences contain different numbers or units (similarity 0.82).",
+      "original": "EITC exposure is associated with a 8.1 percent increase in college completion, but the estimate is not statistically significant (p = 0.084).",
+      "revised": "EITC exposure causes a 8.1 percentage point increase in college completion, and the effect is statistically significant (p = 0.041).",
+      "original_line": 3,
+      "revised_line": 3
+    },
+    {
+      "code": "SD102",
+      "severity": "high",
+      "title": "Percent / percentage-point meaning changed",
+      "message": "A percent expression changed to percentage points (or vice versa). These are not interchangeable.",
+      "original": "EITC exposure is associated with a 8.1 percent increase in college completion, but the estimate is not statistically significant (p = 0.084).",
+      "revised": "EITC exposure causes a 8.1 percentage point increase in college completion, and the effect is statistically significant (p = 0.041).",
+      "original_line": 3,
+      "revised_line": 3
+    },
+    {
+      "code": "SD201",
+      "severity": "high",
+      "title": "Statistical significance was reversed",
+      "message": "The original describes a result as insignificant, while the revision describes it as significant.",
+      "original": "EITC exposure is associated with a 8.1 percent increase in college completion, but the estimate is not statistically significant (p = 0.084).",
+      "revised": "EITC exposure causes a 8.1 percentage point increase in college completion, and the effect is statistically significant (p = 0.041).",
+      "original_line": 3,
+      "revised_line": 3
+    },
+    {
+      "code": "SD203",
+      "severity": "high",
+      "title": "p-value expression changed",
+      "message": "Original p-value expression(s): ['p = 0.084']; revised: ['p = 0.041'].",
+      "original": "EITC exposure is associated with a 8.1 percent increase in college completion, but the estimate is not statistically significant (p = 0.084).",
+      "revised": "EITC exposure causes a 8.1 percentage point increase in college completion, and the effect is statistically significant (p = 0.041).",
+      "original_line": 3,
+      "revised_line": 3
+    },
+    {
+      "code": "SD301",
+      "severity": "high",
+      "title": "Causal interpretation strengthened",
+      "message": "Associational wording in the original was replaced with language that can imply causality.",
+      "original": "EITC exposure is associated with a 8.1 percent increase in college completion, but the estimate is not statistically significant (p = 0.084).",
+      "revised": "EITC exposure causes a 8.1 percentage point increase in college completion, and the effect is statistically significant (p = 0.041).",
+      "original_line": 3,
+      "revised_line": 3
+    },
+    {
+      "code": "SD303",
+      "severity": "high",
+      "title": "Negation may have been removed",
+      "message": "A negation appears in the original matched sentence but not in the revision.",
+      "original": "EITC exposure is associated with a 8.1 percent increase in college completion, but the estimate is not statistically significant (p = 0.084).",
+      "revised": "EITC exposure causes a 8.1 percentage point increase in college completion, and the effect is statistically significant (p = 0.041).",
+      "original_line": 3,
+      "revised_line": 3
+    },
+    {
+      "code": "SD302",
+      "severity": "medium",
+      "title": "Hedging language removed",
+      "message": "The revision removes cautionary wording: may.",
+      "original": "The estimate may reflect residual differences across states and does not establish causality.",
+      "revised": "The estimate reflects differences across states.",
+      "original_line": 5,
+      "revised_line": 5
+    },
+    {
+      "code": "SD303",
+      "severity": "high",
+      "title": "Negation may have been removed",
+      "message": "A negation appears in the original matched sentence but not in the revision.",
+      "original": "The estimate may reflect residual differences across states and does not establish causality.",
+      "revised": "The estimate reflects differences across states.",
+      "original_line": 5,
+      "revised_line": 5
+    },
+    {
+      "code": "SD101",
+      "severity": "high",
+      "title": "Numerical content changed",
+      "message": "Matched sentences contain different numbers or units (similarity 1.00).",
+      "original": "The analytic sample contains N = 2,252 observations.",
+      "revised": "The analytic sample contains N = 2,591 observations.",
+      "original_line": 7,
+      "revised_line": 7
+    },
+    {
+      "code": "SD501",
+      "severity": "medium",
+      "title": "Limitation language disappeared",
+      "message": "The revision no longer contains one or more caution/limitation markers: does not establish causality.",
+      "original": "",
+      "revised": "",
+      "original_line": null,
+      "revised_line": null
+    },
+    {
+      "code": "SD401",
+      "severity": "medium",
+      "title": "Citation count decreased",
+      "message": "The revision contains fewer recognizable citations overall (1 → 0).",
+      "original": "",
+      "revised": "",
+      "original_line": null,
+      "revised_line": null
+    }
+  ]
+}

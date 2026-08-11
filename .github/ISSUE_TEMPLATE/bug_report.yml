@@ -1,0 +1,21 @@
+name: Bug report
+about: Report a false positive, false negative, or parser problem
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: Original text
+      description: Use a minimal, non-confidential example.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Revised text
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
